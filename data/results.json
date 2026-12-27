@@ -2451,6 +2451,21 @@
    "state": "unlisted",
    "winner": "home"
   },
+  "1f588f94-bc7f-484d-94d5-eb58c2ae6354": {
+   "awayMp": "72fe086a-63b3-4991-b5ca-27124b5d98b1",
+   "awayScore": 64,
+   "date": "2026-12-26",
+   "forfeit": false,
+   "gameId": "az26-x375",
+   "gameType": "tournament",
+   "homeMp": "7db007bb-b8c5-40b8-b2a0-93f2036d4fd3",
+   "homeScore": 71,
+   "neutral": true,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "home"
+  },
   "1f5a7b71-d7d3-4010-8fac-ea21cfbac303": {
    "awayMp": "a325e4b4-e5ad-4b9a-b70d-a18f76c0d111",
    "awayScore": 48,
